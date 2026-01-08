@@ -1,0 +1,9 @@
+{
+  "name": "ev-energy-manager",
+  "version": "1.0.0",
+  "description": "新能源汽车能耗管理系统 - 带认证",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
